@@ -644,7 +644,7 @@ def main(phase1_only: bool = False) -> None:
     ax.set_xlabel("Olah Reversal Z-Score (Inflammatory Microglia)", fontsize=9)
     ax.set_title("B. Inference Engineering Comparison\n(Greedy vs n=5 Consensus vs Single T=0.7)", fontweight="bold", loc="left", fontsize=10)
     ax.tick_params(axis="y", labelsize=8)
-    ax.legend(loc="lower left", fontsize=7.3, title="")
+    ax.legend(loc="lower right", fontsize=7.3, title="")
 
     # Panel C: Wet-Lab Ground-Truth Benchmark (Stage 1 Z & Stage 2 Spearman)
     ax = axes[2]
@@ -663,12 +663,12 @@ def main(phase1_only: bool = False) -> None:
     ax.bar(x + bw / 2, w_mean["stage2_spearman"], width=bw, color="#238b45", label="CellGemma Stage 2 Total")
     for idx_x, row in w_mean.iterrows():
         top_y = max(row["mean_shift_only_spearman"], row["stage2_spearman"], 0.0)
-        ax.text(idx_x, top_y + 0.025, f"Z={row['wetlab_concordance_z']:+.1f}", ha="center", va="bottom", fontsize=7.5, fontweight="bold")
+        ax.text(idx_x, top_y + 0.012, f"Z={row['wetlab_concordance_z']:+.1f}", ha="center", va="bottom", fontsize=7.5, fontweight="bold")
     ax.axhline(0.0, color="#222222", linestyle="--", linewidth=0.9)
     ax.set_xticks(x)
     ax.set_xticklabels(w_mean["label"], fontsize=7.5, rotation=18, ha="right")
     ax.set_ylabel("Spearman Correlation vs. Wet-Lab log2FC", fontsize=9)
-    ax.set_ylim(min(-0.25, w_mean[["stage2_spearman", "mean_shift_only_spearman"]].min().min() - 0.08), max(0.45, w_mean[["stage2_spearman", "mean_shift_only_spearman"]].max().max() + 0.12))
+    ax.set_ylim(min(-0.22, w_mean[["stage2_spearman", "mean_shift_only_spearman"]].min().min() - 0.06), max(0.24, w_mean[["stage2_spearman", "mean_shift_only_spearman"]].max().max() + 0.08))
     ax.set_title("C. Wet-Lab Human Microglia Benchmark\n(Spearman rho & Stage 1 Concordance Z)", fontweight="bold", loc="left", fontsize=10)
     ax.legend(loc="upper right", fontsize=7.5)
 

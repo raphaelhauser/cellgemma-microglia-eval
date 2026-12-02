@@ -1,0 +1,81 @@
+perturbation_id,cell_state,method,n_deg,olah_z,composite_z
+STAT1_KD,Inflammatory_Microglia,Greedy (T=0.0),939,3.916941166603777,2.0953812201202906
+Baricitinib,Inflammatory_Microglia,Greedy (T=0.0),1013,6.747041469900962,3.6294015877988657
+Minocycline,Inflammatory_Microglia,Greedy (T=0.0),19,2.377891806257801,1.2137438374133664
+Dexamethasone,Inflammatory_Microglia,Greedy (T=0.0),1003,3.125445966921553,1.234410531930867
+DMSO,Inflammatory_Microglia,Greedy (T=0.0),1007,-4.199067014160328,-2.492316825001532
+OR1A1_KD,Inflammatory_Microglia,Greedy (T=0.0),941,-4.833022943294067,-1.5928845975503108
+IFNA2,Inflammatory_Microglia,Greedy (T=0.0),975,0.5791355685475503,1.1163907499242502
+CSF1R_KD,Inflammatory_Microglia,Greedy (T=0.0),894,-9.406117644653884,-4.948455525755423
+STAT1_KD,DAM_MHCII_Microglia,Greedy (T=0.0),878,7.228799605303444,3.4833787857705207
+Baricitinib,DAM_MHCII_Microglia,Greedy (T=0.0),997,1.0263703275257448,0.43334736164367504
+Minocycline,DAM_MHCII_Microglia,Greedy (T=0.0),10,-0.018943856173342162,0.019560597885506275
+Dexamethasone,DAM_MHCII_Microglia,Greedy (T=0.0),997,3.025836026413788,3.473143086797351
+DMSO,DAM_MHCII_Microglia,Greedy (T=0.0),1002,-4.395739198762473,-2.1504605911049492
+OR1A1_KD,DAM_MHCII_Microglia,Greedy (T=0.0),937,-8.181626325564798,-2.9355809572779457
+IFNA2,DAM_MHCII_Microglia,Greedy (T=0.0),1007,-5.945999020668175,-4.202706046009748
+CSF1R_KD,DAM_MHCII_Microglia,Greedy (T=0.0),898,-3.115562629944843,-1.6932233376178567
+STAT1_KD,Interferon_Microglia,Greedy (T=0.0),941,5.891547871996007,1.920669844274433
+Baricitinib,Interferon_Microglia,Greedy (T=0.0),94,1.7441427813978958,0.6214142346586429
+Minocycline,Interferon_Microglia,Greedy (T=0.0),995,-2.042522417732484,-1.6578730318590167
+Dexamethasone,Interferon_Microglia,Greedy (T=0.0),1008,2.7293413039738934,2.087970084085825
+DMSO,Interferon_Microglia,Greedy (T=0.0),1005,-3.9973496412974003,-2.6273800737884163
+OR1A1_KD,Interferon_Microglia,Greedy (T=0.0),929,-7.481440730494581,-4.001892935960724
+IFNA2,Interferon_Microglia,Greedy (T=0.0),1007,-4.186555498112174,-2.592541816782878
+CSF1R_KD,Interferon_Microglia,Greedy (T=0.0),943,-3.919489243411214,-2.502440475636054
+Dexamethasone,Inflammatory_Microglia,"Stochastic (T=0.7, single)",1010,-5.2121065212397975,-4.347725118431751
+Dexamethasone,Inflammatory_Microglia,"Stochastic (T=0.7, single)",994,5.276866514282691,3.340218813582441
+Minocycline,Inflammatory_Microglia,"Stochastic (T=0.7, single)",993,0.08829789492884452,0.10734378097810547
+Minocycline,Inflammatory_Microglia,"Stochastic (T=0.7, single)",371,2.5987392233460964,0.20007896757756982
+Baricitinib,Inflammatory_Microglia,"Stochastic (T=0.7, single)",1012,2.0651034531253534,0.4958364813390759
+Baricitinib,Inflammatory_Microglia,"Stochastic (T=0.7, single)",995,7.412106377055599,2.8904451847051877
+DMSO,Inflammatory_Microglia,"Stochastic (T=0.7, single)",500,2.7484120015043882,1.4155019179163975
+DMSO,Inflammatory_Microglia,"Stochastic (T=0.7, single)",996,0.06410378789863913,1.0855286388671823
+IFNA2,Inflammatory_Microglia,"Stochastic (T=0.7, single)",1005,-2.5236159307074946,-2.1126120676617584
+IFNA2,Inflammatory_Microglia,"Stochastic (T=0.7, single)",1005,-4.088387961177087,-2.4769458736932966
+STAT1_KD,Inflammatory_Microglia,"Stochastic (T=0.7, single)",920,4.746675379070812,3.2699492838281823
+STAT1_KD,Inflammatory_Microglia,"Stochastic (T=0.7, single)",928,7.824908006154357,2.4459392872532537
+CSF1R_KD,Inflammatory_Microglia,"Stochastic (T=0.7, single)",958,-6.085416199022312,-3.2894217288803036
+CSF1R_KD,Inflammatory_Microglia,"Stochastic (T=0.7, single)",923,-4.706192246965235,-2.3213488399559203
+OR1A1_KD,Inflammatory_Microglia,"Stochastic (T=0.7, single)",939,-1.234516687976252,0.16773586301604115
+OR1A1_KD,Inflammatory_Microglia,"Stochastic (T=0.7, single)",931,-0.8331193684832459,-0.1485720792207701
+Dexamethasone,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",1014,0.525526604316221,1.0632506534441677
+Dexamethasone,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",1008,-2.6495510374460376,-0.03819063209055917
+Minocycline,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",34,0.018203826477917944,-0.4935836745454713
+Minocycline,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",1008,2.0163754158745895,0.4598691584356258
+Baricitinib,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",1008,-0.6804506656640547,-0.20411803100210718
+Baricitinib,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",237,4.687965427976743,3.0764703821627486
+DMSO,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",995,-5.375043551092081,-1.713036055851644
+DMSO,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",726,-2.3805037838679595,-0.25916902442601253
+IFNA2,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",1016,-6.894098720616726,-4.635686791660126
+IFNA2,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",1014,-6.213070911424002,-3.6597720353237775
+STAT1_KD,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",879,2.094519756749634,0.7152097370340045
+STAT1_KD,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",935,5.235749552657075,1.3221456766184254
+CSF1R_KD,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",944,-7.301086990091815,-3.5809778519501823
+CSF1R_KD,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",928,-5.715044512177368,-2.775914701285132
+OR1A1_KD,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",305,-9.511066850929259,-4.45231927172314
+OR1A1_KD,DAM_MHCII_Microglia,"Stochastic (T=0.7, single)",217,-0.8105312299587639,-0.44176249380791854
+Dexamethasone,Interferon_Microglia,"Stochastic (T=0.7, single)",1018,3.0278110049646214,3.404453093986336
+Dexamethasone,Interferon_Microglia,"Stochastic (T=0.7, single)",977,1.2348787869625975,0.2967900551283932
+Minocycline,Interferon_Microglia,"Stochastic (T=0.7, single)",8,1.5595701322082602,0.8050386160383072
+Minocycline,Interferon_Microglia,"Stochastic (T=0.7, single)",1014,5.898989346159881,3.523364976676821
+Baricitinib,Interferon_Microglia,"Stochastic (T=0.7, single)",175,0.5195877988975406,0.401386538158667
+Baricitinib,Interferon_Microglia,"Stochastic (T=0.7, single)",42,3.254953127996048,1.6223117771738094
+DMSO,Interferon_Microglia,"Stochastic (T=0.7, single)",333,-11.434426129375193,-5.2754822784013
+DMSO,Interferon_Microglia,"Stochastic (T=0.7, single)",1002,-8.634733283202532,-4.034282445925587
+IFNA2,Interferon_Microglia,"Stochastic (T=0.7, single)",986,-8.377507882603094,-4.586666022233683
+IFNA2,Interferon_Microglia,"Stochastic (T=0.7, single)",1011,-5.029973131945754,-3.1628359286264276
+STAT1_KD,Interferon_Microglia,"Stochastic (T=0.7, single)",921,7.5920376691893,2.905925821270304
+STAT1_KD,Interferon_Microglia,"Stochastic (T=0.7, single)",25,0.020704417914484154,-0.6431232493800599
+CSF1R_KD,Interferon_Microglia,"Stochastic (T=0.7, single)",938,-7.038840007859079,-3.7494962661501763
+CSF1R_KD,Interferon_Microglia,"Stochastic (T=0.7, single)",930,-6.088355868210327,-2.823472543922577
+OR1A1_KD,Interferon_Microglia,"Stochastic (T=0.7, single)",912,-4.855154457236333,-1.4261631333738058
+OR1A1_KD,Interferon_Microglia,"Stochastic (T=0.7, single)",950,-6.477849621583796,-1.809509212244065
+STAT1_KD,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",75,3.4191413051830635,0.2611830158396522
+Baricitinib,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",441,5.605399918023904,2.7749622268496235
+Minocycline,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",27,1.29892862547997,0.6322546061139481
+Dexamethasone,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",245,1.6971587499794916,0.06330318629211329
+DMSO,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",127,-1.271963083386693,-0.17224672533361662
+OR1A1_KD,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",497,-1.7168684005325268,-0.8858978923148534
+IFNA2,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",482,-3.412506006222294,-2.508756540276951
+CSF1R_KD,Inflammatory_Microglia,"Consensus (n=5, T=0.7)",301,-6.035453932146746,-3.3911566682094145

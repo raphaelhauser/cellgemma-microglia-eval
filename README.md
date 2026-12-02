@@ -71,16 +71,38 @@ On the unperturbed `Homeostatic_Microglia` baseline check, `IFNG` shifted the `I
 
 ---
 
-## In-Silico Vehicle Calibration (Fixing OOD Baseline Drift)
+## Phase 2: Vehicle Calibration, Inference Engineering & Wet-Lab Benchmark
 
-![In-silico vehicle calibration](figures/fig3_vehicle_calibration.png)
+![Phase 2 calibration, inference engineering, and wet-lab benchmark](figures/fig3_calibration_and_wetlab_benchmark.png)
 
-Because inert `DMSO`, `Sucrose`, and unexpressed `OR1A1_KD` controls all triggered ~700-915 DEGs, we tested whether subtracting genes shared with state-matched null controls (`DMSO` for `tahoe` drugs, `OR1A1_KD` for `k562` CRISPRi across all `36` drug and CRISPRi perturbations) removes out-of-distribution baseline drift (`results/vehicle_calibrated_scores.csv`, `results/vehicle_calibration_summary.json`):
+To separate model priors from deployable signal, we ran three Phase 2 experiments (`scripts/05_prepare_phase2_benchmark.py`, `72` native `bfloat16` prompts on Colab GPU, analyzed in `scripts/06_analyze_phase2.py`):
+
+### 1. In-Silico Vehicle Calibration (`results/vehicle_calibrated_scores.csv`)
+Because inert `DMSO`, `Sucrose`, and unexpressed `OR1A1_KD` controls all triggered ~700-915 DEGs, we tested whether subtracting genes shared with state-matched null controls (`DMSO` for `tahoe` drugs, `OR1A1_KD` for `k562` CRISPRi across all `36` drug and CRISPRi perturbations) removes out-of-distribution baseline drift (`results/vehicle_calibration_summary.json`):
 
 - **23.1% shared null drift:** Filtering out DEG predictions present in the state-matched `DMSO` or `OR1A1_KD` union removed `23.09%` of predicted DEGs on average (`23.00%` in `tahoe`, `23.32%` in `k562`). Across `50` non-`DMSO` `tahoe` runs on `Inflammatory_Microglia`, the most frequently shared `DMSO` drift genes were downregulated ribosomal/chemokine transcripts (`RPS27` 43/50, `RPL36A` 40/50, `RPS29` 40/50, `TMSB4X` 39/50, `CCL3` 36/50) and upregulated interferon/MHC class I genes (`OAS1` 33/50, `HLA-A` 31/50, `ISG15` 28/50).
-- **Mean-score shift without scrambling real biology:** Subtracting null drift shifted mean Olah activation reversal Z from `-1.26` to `+0.53` (`tahoe`) and from `-0.71` to `+0.96` (`k562`), while preserving strong overall rank concordance (`Spearman r = 0.87, p = 6.1e-12` on Olah Z; `r = 0.90, p = 5.6e-14` on composite Z).
+- **Mean-score shift without scrambling rankings:** Subtracting null drift shifted mean Olah activation reversal Z from `-1.26` to `+0.53` (`tahoe`) and from `-0.71` to `+0.96` (`k562`), while preserving strong overall rank concordance (`Spearman r = 0.87, p = 6.1e-12` on Olah Z; `r = 0.90, p = 5.6e-14` on composite Z).
 - **Inert control snaps back to neutral:** Before calibration, `Sucrose` looked strongly anti-rejuvenation (`raw Olah Z = -5.14`, `composite = -2.55`). Removing its `23.5%` overlap with `DMSO` collapsed `Sucrose` to neutral (**`cal Olah Z = -0.51`**, `composite = -0.31`), confirming the raw penalty came from shared baseline drift rather than drug signal.
 - **Rescued hits and surviving true negatives:** `STAT1_KD` remained #1 (`+4.59 -> +4.74`), `APOE_KD` rose from `+1.74` to `+3.99` (`composite +1.82`), `Torin 1` jumped `+0.73 -> +2.48`, `Pexidartinib` flipped `-0.15 -> +2.00`, and `Pioglitazone` flipped `-0.21 -> +1.54`, alongside `TGFBR1_KD` (`+3.37`), `MCC950` (`+3.02`), `Navitoclax` (`+2.95`), `Baricitinib` (`+2.90`), and `Minocycline` (`+2.04`). Meanwhile, `CSF1R_KD` (`-2.67`), `Vorinostat` (`-2.36`), and `NFKB1_KD` (`-2.22`) remained clearly negative.
+
+### 2. Inference Engineering: `T=0.7` Single vs. `T=0.0` Greedy vs. `n=5` Consensus (`results/inference_engineering_comparison.csv`)
+Evaluating `8` core perturbations (`STAT1_KD`, `Baricitinib`, `Minocycline`, `Dexamethasone`, `DMSO`, `OR1A1_KD`, `IFNA2`, `CSF1R_KD`) under greedy decoding (`T=0.0`, `24` runs across all 3 activated states) and `n=5` majority-vote consensus (`>=3/5` replicates at `T=0.7` on `Inflammatory_Microglia`):
+
+- **`T=0.0` greedy fixes variance, not null hallucination:** Greedy decoding raised 3-state mean Olah Z for `STAT1_KD` (`+4.59 -> +5.68`), `Dexamethasone` (`+0.37 -> +2.96`), and `Baricitinib` (`+2.88 -> +3.17`), but still emitted `1,004.7` DEGs on `DMSO` (`Z = -4.20`) and `935.7` DEGs on `OR1A1_KD` (`Z = -6.83`), while shrinking `Minocycline` (`+2.03 -> +0.11`).
+- **`n=5` consensus suppresses `DMSO` inflation:** Requiring `>=3/5` agreement on `Inflammatory_Microglia` pruned `DMSO` from `748.0` DEGs (`Z = +1.41` in singles) down to `127` DEGs (`Z = -1.27`), lifted `Baricitinib` to `+5.61` (`441` consensus DEGs, `composite +2.77`), and stabilized volatile `Dexamethasone` singles (`-5.21` and `+5.28` -> `+1.70` consensus), though low overlap also pruned `STAT1_KD` (`924.0 -> 75` DEGs, `Z = +3.42`) and `Minocycline` (`682.0 -> 27` DEGs, `Z = +1.30`).
+
+### 3. Wet-Lab Human Microglia Ground-Truth Benchmark (`results/wetlab_benchmark_results.csv`)
+Evaluating native `bfloat16` predictions (`T=0.0` greedy + two `T=0.7` replicates per contrast) directly against real bulk/pseudobulk human microglia RNA-seq differential expression (`GSE255658` iPSC-derived microglia; `GSE301269` HMC3 microglia treated with `30 nM` `CDDO-Im` and/or `IFNG`):
+
+| Wet-Lab Contrast | Perturbation | Decoder | Stage 1 Conc. Z | Sign Acc. | Stage 2 Spearman | Mean-Shift Only Spearman | Stage 2 Pearson |
+| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| `GSE255658` iMGL + `IFNG` | `IFNG` | `parse` | **+27.37** | **83.8%** | 0.117 | 0.110 | 0.341 |
+| `GSE301269` HMC3 + `IFNG` | `IFNG` | `parse` | **+5.05** | **68.2%** | 0.105 | 0.103 | 0.072 |
+| `GSE301269` HMC3 + `CDDO-Im` | `CDDO-Im` | `tahoe` | +1.57 | 53.3% | 0.106 | 0.110 | 0.042 |
+| `GSE301269` HMC3 IFN+`CDDO-Im` | `CDDO-Im` | `tahoe` | +1.58 | 53.8% | 0.089 | 0.087 | 0.045 |
+| `GSE255658` iMGL `PILRA` KO | `PILRA_KD` | `k562` | -0.99 | 50.5% | -0.130 | -0.149 | -0.030 |
+
+- **Conserved cytokine signaling transfers; OOD KO/drugs hit Stage 2 ceiling:** On primary iMGL `IFNG`, CellGemma Stage 1 achieved `Z = +27.37` (`Greedy +28.32, p = 0.001`) and `83.8%` directional accuracy (`85.3%` greedy, predicting `+CXCL9`, `+CXCL10`, `+IDO1`, `+GBP1`, `+GBP5`, `-SPP1`), and reached `Z = +5.05` (`68.2%` sign accuracy) on HMC3 `IFNG`. On OOD `CDDO-Im` (`30 nM`) and `PILRA_KD`, greedy Stage 1 reached weak significance on `CDDO-Im` (`Z = +2.81, p = 0.003` and `+2.23, p = 0.021`), while overall `Stage 2 Spearman` matched `Mean-Shift Only Spearman` across every single contrast (confirmatory wet-lab evidence for FM3). For `PILRA_KD`, vehicle calibration shifted Stage 2 Spearman from `-0.130` to `+0.028`.
 
 ---
 
@@ -96,13 +118,13 @@ scripts/
   colab_vllm_infer.py             # High-throughput native bfloat16 vLLM runner for Colab GPU
   run_colab_l4_vllm.sh            # End-to-end google-colab-cli runner (G4 -> A100 -> L4 fallback)
   04_analyze_and_plot.py          # Permutation scoring, Stage 2 audit, FM1-FM5 diagnostics, Fig 1-2
-  05_prepare_phase2_benchmark.py  # Optional Phase 2: greedy/consensus + GSE255658/GSE301269 benchmarks
-  run_colab_phase2.sh             # Optional Phase 2 GPU runner (auto-retries G4 -> A100 -> L4)
-  06_analyze_phase2.py            # Vehicle calibration (--phase1-only, Fig 3) & optional Phase 2 suite
+  05_prepare_phase2_benchmark.py  # Prepares greedy/consensus + GSE255658/GSE301269 benchmark prompts
+  run_colab_phase2.sh             # Runs 72-prompt Phase 2 native bfloat16 inference on Colab GPU
+  06_analyze_phase2.py            # Vehicle calibration, greedy/consensus, wet-lab audit, Fig 3
 notebooks/
   run_cellgemma_bf16_colab.ipynb  # Standalone Colab Pro notebook (Transformers bfloat16)
 data/processed/                   # Processed signatures, perturbation metadata, and prompt JSONLs
-results/                          # Predictions (JSONL), summary CSVs, calibration & failure-mode JSONs
+results/                          # Predictions (JSONL), summary CSVs, Phase 2 & failure-mode JSONs
 figures/                          # Publication figures (300 DPI PNG + vector PDF)
 ```
 
@@ -114,16 +136,13 @@ PYTHONPATH=scripts .venv/bin/python scripts/00_download_assets.py
 PYTHONPATH=scripts .venv/bin/python scripts/01_prepare_microglia_data.py
 PYTHONPATH=scripts .venv/bin/python scripts/02_build_perturbation_panel.py
 PYTHONPATH=scripts .venv/bin/python scripts/03_run_cellgemma.py --prepare-only
+PYTHONPATH=scripts .venv/bin/python scripts/05_prepare_phase2_benchmark.py
 
-# Run full native bfloat16 inference on Colab Pro (requires google-colab-cli)
+# Run native bfloat16 inference on Colab Pro (requires google-colab-cli)
 bash scripts/run_colab_l4_vllm.sh
-
-# Analyze main screen, audit failure modes, run zero-GPU vehicle calibration, and render Figures 1-3
-PYTHONPATH=scripts .venv/bin/python scripts/04_analyze_and_plot.py
-PYTHONPATH=scripts .venv/bin/python scripts/06_analyze_phase2.py --phase1-only
-
-# Optional extension (already prepared in data/processed/phase2_tasks.jsonl):
-# Run 72-prompt greedy/consensus + wet-lab GSE255658/GSE301269 GPU benchmark and full Phase 2 analysis
 bash scripts/run_colab_phase2.sh
+
+# Analyze Phase 1 & Phase 2, audit failure modes, and regenerate Figures 1-3
+PYTHONPATH=scripts .venv/bin/python scripts/04_analyze_and_plot.py
 PYTHONPATH=scripts .venv/bin/python scripts/06_analyze_phase2.py
 ```

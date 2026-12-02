@@ -1,0 +1,332 @@
+{
+  "vehicle_calibration_summary": {
+    "mean_null_overlap_removed_frac": 0.2309,
+    "top_after_cal": [
+      {
+        "perturbation_id": "STAT1_KD",
+        "raw_olah_z": 4.585765796955943,
+        "cal_olah_z": 4.744019210916709,
+        "raw_composite_z": 1.6693410927706849,
+        "cal_composite_z": 1.7547233313112394
+      },
+      {
+        "perturbation_id": "APOE_KD",
+        "raw_olah_z": 1.735802983933785,
+        "cal_olah_z": 3.9870294362210132,
+        "raw_composite_z": 0.7592867689915773,
+        "cal_composite_z": 1.8246020863102892
+      },
+      {
+        "perturbation_id": "TGFBR1_KD",
+        "raw_olah_z": 2.714662519501213,
+        "cal_olah_z": 3.3678754785457055,
+        "raw_composite_z": 1.3128127136881265,
+        "cal_composite_z": 1.539384504666355
+      },
+      {
+        "perturbation_id": "MCC950",
+        "raw_olah_z": 2.2795820391409407,
+        "cal_olah_z": 3.0184347398059717,
+        "raw_composite_z": 0.4084130297236788,
+        "cal_composite_z": 0.7990611708134175
+      },
+      {
+        "perturbation_id": "Navitoclax",
+        "raw_olah_z": 2.7375383559893502,
+        "cal_olah_z": 2.94520105638998,
+        "raw_composite_z": 1.0468647159898612,
+        "cal_composite_z": 1.2017253797214036
+      },
+      {
+        "perturbation_id": "Baricitinib",
+        "raw_olah_z": 2.8765442532312044,
+        "cal_olah_z": 2.898209709094217,
+        "raw_composite_z": 1.3803887220895634,
+        "cal_composite_z": 1.5651078714319755
+      },
+      {
+        "perturbation_id": "Torin 1",
+        "raw_olah_z": 0.7345799508315592,
+        "cal_olah_z": 2.4813755285416907,
+        "raw_composite_z": 0.19787963686235774,
+        "cal_composite_z": 1.1532905947271235
+      },
+      {
+        "perturbation_id": "Minocycline",
+        "raw_olah_z": 2.030029306499265,
+        "cal_olah_z": 2.044289591272696,
+        "raw_composite_z": 0.7670186375268263,
+        "cal_composite_z": 0.7384841066486777
+      }
+    ],
+    "bottom_after_cal": [
+      {
+        "perturbation_id": "Rapamycin",
+        "raw_olah_z": -4.0701257733949765,
+        "cal_olah_z": -1.3930847975539447,
+        "raw_composite_z": -1.4681003970303068,
+        "cal_composite_z": -0.2012708441038665
+      },
+      {
+        "perturbation_id": "Quercetin",
+        "raw_olah_z": -4.438522909284089,
+        "cal_olah_z": -1.6574192260588696,
+        "raw_composite_z": -1.7359610803562724,
+        "cal_composite_z": -0.42175640011494675
+      },
+      {
+        "perturbation_id": "NFKB1_KD",
+        "raw_olah_z": -5.350098000419103,
+        "cal_olah_z": -2.220598061566013,
+        "raw_composite_z": -2.8797232075895547,
+        "cal_composite_z": -1.3343277862120086
+      },
+      {
+        "perturbation_id": "Vorinostat",
+        "raw_olah_z": -6.52822994299729,
+        "cal_olah_z": -2.362411623145333,
+        "raw_composite_z": -3.1628870048155524,
+        "cal_composite_z": -0.9895573378391563
+      },
+      {
+        "perturbation_id": "CSF1R_KD",
+        "raw_olah_z": -6.155822637387689,
+        "cal_olah_z": -2.666740296653565,
+        "raw_composite_z": -3.090105322024048,
+        "cal_composite_z": -1.5070734361458509
+      }
+    ]
+  },
+  "inference_engineering_means": [
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "Baricitinib",
+      "n_deg": 441.0,
+      "olah_z": 5.605399918023904,
+      "composite_z": 2.7749622268496235
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "CSF1R_KD",
+      "n_deg": 301.0,
+      "olah_z": -6.035453932146746,
+      "composite_z": -3.3911566682094145
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "DMSO",
+      "n_deg": 127.0,
+      "olah_z": -1.271963083386693,
+      "composite_z": -0.17224672533361662
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "Dexamethasone",
+      "n_deg": 245.0,
+      "olah_z": 1.6971587499794916,
+      "composite_z": 0.06330318629211329
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "IFNA2",
+      "n_deg": 482.0,
+      "olah_z": -3.412506006222294,
+      "composite_z": -2.508756540276951
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "Minocycline",
+      "n_deg": 27.0,
+      "olah_z": 1.29892862547997,
+      "composite_z": 0.6322546061139481
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "OR1A1_KD",
+      "n_deg": 497.0,
+      "olah_z": -1.7168684005325268,
+      "composite_z": -0.8858978923148534
+    },
+    {
+      "method": "Consensus (n=5, T=0.7)",
+      "perturbation_id": "STAT1_KD",
+      "n_deg": 75.0,
+      "olah_z": 3.4191413051830635,
+      "composite_z": 0.2611830158396522
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "Baricitinib",
+      "n_deg": 701.3333333333334,
+      "olah_z": 3.1725181929415345,
+      "composite_z": 1.561387728033728
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "CSF1R_KD",
+      "n_deg": 911.6666666666666,
+      "olah_z": -5.480389839336648,
+      "composite_z": -3.0480397796697782
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "DMSO",
+      "n_deg": 1004.6666666666666,
+      "olah_z": -4.197385284740068,
+      "composite_z": -2.4233858299649658
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "Dexamethasone",
+      "n_deg": 1002.6666666666666,
+      "olah_z": 2.960207765769745,
+      "composite_z": 2.265174567604681
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "IFNA2",
+      "n_deg": 996.3333333333334,
+      "olah_z": -3.184472983410933,
+      "composite_z": -1.8929523709561253
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "Minocycline",
+      "n_deg": 341.3333333333333,
+      "olah_z": 0.10547517745065822,
+      "composite_z": -0.141522865520048
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "OR1A1_KD",
+      "n_deg": 935.6666666666666,
+      "olah_z": -6.832029999784481,
+      "composite_z": -2.8434528302629936
+    },
+    {
+      "method": "Greedy (T=0.0)",
+      "perturbation_id": "STAT1_KD",
+      "n_deg": 919.3333333333334,
+      "olah_z": 5.679096214634409,
+      "composite_z": 2.499809950055081
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "Baricitinib",
+      "n_deg": 578.1666666666666,
+      "olah_z": 2.8765442532312044,
+      "composite_z": 1.3803887220895634
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "CSF1R_KD",
+      "n_deg": 936.8333333333334,
+      "olah_z": -6.155822637387689,
+      "composite_z": -3.090105322024048
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "DMSO",
+      "n_deg": 758.6666666666666,
+      "olah_z": -4.168698493022457,
+      "composite_z": -1.4634898746368272
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "Dexamethasone",
+      "n_deg": 1003.5,
+      "olah_z": 0.36723755864004937,
+      "composite_z": 0.6197994776031713
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "IFNA2",
+      "n_deg": 1006.1666666666666,
+      "olah_z": -5.521109089745693,
+      "composite_z": -3.439086453199845
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "Minocycline",
+      "n_deg": 571.3333333333334,
+      "olah_z": 2.030029306499265,
+      "composite_z": 0.7670186375268263
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "OR1A1_KD",
+      "n_deg": 709.0,
+      "olah_z": -3.953706369361275,
+      "composite_z": -1.3517650545589432
+    },
+    {
+      "method": "Stochastic (T=0.7, single)",
+      "perturbation_id": "STAT1_KD",
+      "n_deg": 768.0,
+      "olah_z": 4.585765796955943,
+      "composite_z": 1.6693410927706849
+    }
+  ],
+  "wetlab_summary": [
+    {
+      "contrast": "GSE255658_iMGL_IFNG",
+      "perturbation": "IFNG",
+      "decoder": "parse",
+      "wetlab_concordance_z": 27.36966666666667,
+      "sign_accuracy": 0.8375,
+      "stage2_spearman": 0.11713333333333333,
+      "stage2_pearson": 0.34096666666666664,
+      "mean_shift_only_spearman": 0.1098,
+      "cal_concordance_z": NaN,
+      "cal_stage2_spearman": NaN
+    },
+    {
+      "contrast": "GSE255658_iMGL_PILRA_KO",
+      "perturbation": "PILRA_KD",
+      "decoder": "k562",
+      "wetlab_concordance_z": -0.9863333333333335,
+      "sign_accuracy": 0.5049666666666667,
+      "stage2_spearman": -0.13036666666666666,
+      "stage2_pearson": -0.030166666666666665,
+      "mean_shift_only_spearman": -0.1489,
+      "cal_concordance_z": -2.7483333333333335,
+      "cal_stage2_spearman": 0.028233333333333333
+    },
+    {
+      "contrast": "GSE301269_HMC3_CDDO_Im",
+      "perturbation": "CDDO-Im",
+      "decoder": "tahoe",
+      "wetlab_concordance_z": 1.574,
+      "sign_accuracy": 0.5326,
+      "stage2_spearman": 0.10646666666666667,
+      "stage2_pearson": 0.041666666666666664,
+      "mean_shift_only_spearman": 0.1095,
+      "cal_concordance_z": 0.42366666666666664,
+      "cal_stage2_spearman": -0.009733333333333333
+    },
+    {
+      "contrast": "GSE301269_HMC3_IFNG",
+      "perturbation": "IFNG",
+      "decoder": "parse",
+      "wetlab_concordance_z": 5.049,
+      "sign_accuracy": 0.6824,
+      "stage2_spearman": 0.10486666666666666,
+      "stage2_pearson": 0.07173333333333333,
+      "mean_shift_only_spearman": 0.10259999999999998,
+      "cal_concordance_z": NaN,
+      "cal_stage2_spearman": NaN
+    },
+    {
+      "contrast": "GSE301269_HMC3_IFN_CDDO_Im",
+      "perturbation": "CDDO-Im",
+      "decoder": "tahoe",
+      "wetlab_concordance_z": 1.5796666666666663,
+      "sign_accuracy": 0.5379666666666666,
+      "stage2_spearman": 0.08916666666666666,
+      "stage2_pearson": 0.04543333333333333,
+      "mean_shift_only_spearman": 0.0873,
+      "cal_concordance_z": 1.2243333333333333,
+      "cal_stage2_spearman": -0.007033333333333333
+    }
+  ]
+}
