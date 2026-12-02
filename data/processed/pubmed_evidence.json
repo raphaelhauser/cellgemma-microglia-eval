@@ -1,0 +1,106 @@
+{
+  "Rapamycin": {
+    "pubmed_microglia_neuroinflammation": 737,
+    "pubmed_aging_longevity": 3973
+  },
+  "Everolimus": {
+    "pubmed_microglia_neuroinflammation": 19,
+    "pubmed_aging_longevity": 112
+  },
+  "Torin 1": {
+    "pubmed_microglia_neuroinflammation": 0,
+    "pubmed_aging_longevity": 22
+  },
+  "Spermidine": {
+    "pubmed_microglia_neuroinflammation": 56,
+    "pubmed_aging_longevity": 689
+  },
+  "Dasatinib": {
+    "pubmed_microglia_neuroinflammation": 50,
+    "pubmed_aging_longevity": 466
+  },
+  "Quercetin": {
+    "pubmed_microglia_neuroinflammation": 517,
+    "pubmed_aging_longevity": 1506
+  },
+  "Fisetin": {
+    "pubmed_microglia_neuroinflammation": 62,
+    "pubmed_aging_longevity": 248
+  },
+  "Navitoclax": {
+    "pubmed_microglia_neuroinflammation": 12,
+    "pubmed_aging_longevity": 264
+  },
+  "Dexamethasone": {
+    "pubmed_microglia_neuroinflammation": 1692,
+    "pubmed_aging_longevity": 1447
+  },
+  "Minocycline": {
+    "pubmed_microglia_neuroinflammation": 1601,
+    "pubmed_aging_longevity": 150
+  },
+  "Pioglitazone": {
+    "pubmed_microglia_neuroinflammation": 199,
+    "pubmed_aging_longevity": 145
+  },
+  "Baricitinib": {
+    "pubmed_microglia_neuroinflammation": 25,
+    "pubmed_aging_longevity": 61
+  },
+  "Ruxolitinib": {
+    "pubmed_microglia_neuroinflammation": 51,
+    "pubmed_aging_longevity": 84
+  },
+  "Pexidartinib": {
+    "pubmed_microglia_neuroinflammation": 108,
+    "pubmed_aging_longevity": 26
+  },
+  "MCC950": {
+    "pubmed_microglia_neuroinflammation": 251,
+    "pubmed_aging_longevity": 69
+  },
+  "Dimethyl fumarate": {
+    "pubmed_microglia_neuroinflammation": 250,
+    "pubmed_aging_longevity": 55
+  },
+  "Vorinostat": {
+    "pubmed_microglia_neuroinflammation": 37,
+    "pubmed_aging_longevity": 68
+  },
+  "Panobinostat": {
+    "pubmed_microglia_neuroinflammation": 3,
+    "pubmed_aging_longevity": 24
+  },
+  "Trametinib": {
+    "pubmed_microglia_neuroinflammation": 10,
+    "pubmed_aging_longevity": 73
+  },
+  "Metformin": {
+    "pubmed_microglia_neuroinflammation": 335,
+    "pubmed_aging_longevity": 1803
+  },
+  "Canagliflozin": {
+    "pubmed_microglia_neuroinflammation": 14,
+    "pubmed_aging_longevity": 76
+  },
+  "Ibuprofen": {
+    "pubmed_microglia_neuroinflammation": 265,
+    "pubmed_aging_longevity": 219
+  },
+  "DMSO": {
+    "pubmed_microglia_neuroinflammation": 97,
+    "pubmed_aging_longevity": 305
+  },
+  "Sucrose": {
+    "pubmed_microglia_neuroinflammation": 881,
+    "pubmed_aging_longevity": 1994
+  },
+  "Doxorubicin": {
+    "pubmed_microglia_neuroinflammation": 193,
+    "pubmed_aging_longevity": 1480
+  },
+  "PMA": {
+    "pubmed_microglia_neuroinflammation": 185,
+    "pubmed_aging_longevity": 526
+  }
+}

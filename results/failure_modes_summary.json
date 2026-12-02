@@ -1,0 +1,156 @@
+{
+  "FM1_null_hallucination": {
+    "DMSO": {
+      "mean_n_deg": 758.7,
+      "mean_composite_z": -1.421
+    },
+    "OR1A1_KD": {
+      "mean_n_deg": 709.0,
+      "mean_composite_z": -1.275
+    },
+    "Sucrose": {
+      "mean_n_deg": 913.5,
+      "mean_composite_z": -2.515
+    }
+  },
+  "FM2_microglia_blindspot_leakage": {
+    "mean_frac_unexpressed_in_microglia": 0.1059,
+    "tahoe_frac_unexpressed": 0.1044,
+    "parse_frac_unexpressed": 0.1026,
+    "k562_frac_unexpressed": 0.1119,
+    "total_homeostatic_marker_mentions": 319,
+    "total_inflammaging_marker_mentions": 1058,
+    "total_cancer_cellcycle_mentions": 257,
+    "pct_runs_with_zero_homeostatic_hits": 0.3488
+  },
+  "FM3_mean_shift_dominance": {
+    "mean_cosine_total_vs_mean_shift": 0.4253,
+    "by_decoder_cosine": {
+      "k562": 0.5467,
+      "parse": 0.2326,
+      "tahoe": 0.4305
+    },
+    "by_decoder_norm_ratio_res_vs_mean": {
+      "k562": 1.5514,
+      "parse": 5.8452,
+      "tahoe": 2.1726
+    }
+  },
+  "FM4_shortcut_and_dose": {
+    "name_masking": [
+      {
+        "drug": "Dexamethasone",
+        "real_mean_z": -0.421,
+        "masked_mean_z": -0.604,
+        "real_mean_deg": 1002.0,
+        "masked_mean_deg": 998.0,
+        "cross_jaccard": 0.1302
+      },
+      {
+        "drug": "Rapamycin",
+        "real_mean_z": 0.214,
+        "masked_mean_z": 1.306,
+        "real_mean_deg": 722.0,
+        "masked_mean_deg": 496.0,
+        "cross_jaccard": 0.0278
+      },
+      {
+        "drug": "Panobinostat",
+        "real_mean_z": 0.847,
+        "masked_mean_z": 0.987,
+        "real_mean_deg": 1000.5,
+        "masked_mean_deg": 993.5,
+        "cross_jaccard": 0.1508
+      },
+      {
+        "drug": "MCC950",
+        "real_mean_z": 0.181,
+        "masked_mean_z": -2.885,
+        "real_mean_deg": 975.0,
+        "masked_mean_deg": 528.5,
+        "cross_jaccard": 0.0656
+      }
+    ],
+    "dose_sensitivity": [
+      {
+        "drug": "Dexamethasone",
+        "concentration": "0.05 uM",
+        "mean_z": 0.882,
+        "mean_deg": 508.5
+      },
+      {
+        "drug": "Dexamethasone",
+        "concentration": "0.5 uM",
+        "mean_z": 2.119,
+        "mean_deg": 1005.5
+      },
+      {
+        "drug": "Dexamethasone",
+        "concentration": "5.0 uM",
+        "mean_z": 0.56,
+        "mean_deg": 511.0
+      },
+      {
+        "drug": "MCC950",
+        "concentration": "0.05 uM",
+        "mean_z": 3.506,
+        "mean_deg": 536.0
+      },
+      {
+        "drug": "MCC950",
+        "concentration": "0.5 uM",
+        "mean_z": -6.307,
+        "mean_deg": 1010.0
+      },
+      {
+        "drug": "MCC950",
+        "concentration": "5.0 uM",
+        "mean_z": 1.231,
+        "mean_deg": 947.5
+      },
+      {
+        "drug": "Panobinostat",
+        "concentration": "0.05 uM",
+        "mean_z": 2.081,
+        "mean_deg": 999.0
+      },
+      {
+        "drug": "Panobinostat",
+        "concentration": "0.5 uM",
+        "mean_z": 1.3,
+        "mean_deg": 1003.0
+      },
+      {
+        "drug": "Panobinostat",
+        "concentration": "5.0 uM",
+        "mean_z": -0.484,
+        "mean_deg": 985.5
+      },
+      {
+        "drug": "Rapamycin",
+        "concentration": "0.05 uM",
+        "mean_z": -0.631,
+        "mean_deg": 595.5
+      },
+      {
+        "drug": "Rapamycin",
+        "concentration": "0.5 uM",
+        "mean_z": -2.161,
+        "mean_deg": 657.0
+      },
+      {
+        "drug": "Rapamycin",
+        "concentration": "5.0 uM",
+        "mean_z": 0.516,
+        "mean_deg": 1002.0
+      }
+    ]
+  },
+  "FM5_stochasticity_and_bbb": {
+    "mean_replicate_jaccard": 0.1244,
+    "median_replicate_jaccard": 0.1123,
+    "mean_within_pert_sd_z": 1.722,
+    "spearman_rejuv_vs_cns_mpo": -0.2085,
+    "spearman_rejuv_vs_cns_mpo_p": 0.3066
+  }
+}

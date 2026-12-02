@@ -1,0 +1,162 @@
+{
+  "states": {
+    "Inflammatory_Microglia": {
+      "clusters": [
+        "Microglia cluster 5"
+      ],
+      "n_cells": 578,
+      "n_donors": 16,
+      "disease_counts": {
+        "temporal lobe epilepsy": 467,
+        "Alzheimer disease": 111
+      },
+      "total_raw_umis": 1610087.0
+    },
+    "DAM_MHCII_Microglia": {
+      "clusters": [
+        "Microglia cluster 7",
+        "Microglia cluster 8"
+      ],
+      "n_cells": 1076,
+      "n_donors": 17,
+      "disease_counts": {
+        "Alzheimer disease": 795,
+        "temporal lobe epilepsy": 281
+      },
+      "total_raw_umis": 2161114.0
+    },
+    "Interferon_Microglia": {
+      "clusters": [
+        "Microglia cluster 4"
+      ],
+      "n_cells": 621,
+      "n_donors": 15,
+      "disease_counts": {
+        "Alzheimer disease": 591,
+        "temporal lobe epilepsy": 30
+      },
+      "total_raw_umis": 1517937.0
+    },
+    "Homeostatic_Microglia": {
+      "clusters": [
+        "Microglia cluster 1",
+        "Microglia cluster 2"
+      ],
+      "n_cells": 12895,
+      "n_donors": 17,
+      "disease_counts": {
+        "Alzheimer disease": 11784,
+        "temporal lobe epilepsy": 1111
+      },
+      "total_raw_umis": 28466484.0
+    }
+  },
+  "decoder_scales": {
+    "tahoe": 1543.0,
+    "k562": 12142.0,
+    "parse": 10000.0
+  },
+  "unexpressed_crispri_control": "OR1A1",
+  "expressed_counts_summary": {
+    "Inflammatory_Microglia": {
+      "n_expressed_protein_coding": 12858,
+      "expressed_genes_sample": [
+        "A1BG",
+        "A2M",
+        "A2ML1",
+        "AAAS",
+        "AACS",
+        "AAGAB",
+        "AAK1",
+        "AAMDC",
+        "AAMP",
+        "AANAT",
+        "AAR2",
+        "AARS1",
+        "AARS2",
+        "AARSD1",
+        "AASDH",
+        "AASDHPPT",
+        "AASS",
+        "AATF",
+        "AATK",
+        "ABAT"
+      ]
+    },
+    "DAM_MHCII_Microglia": {
+      "n_expressed_protein_coding": 13106,
+      "expressed_genes_sample": [
+        "A1BG",
+        "A2M",
+        "A2ML1",
+        "AAAS",
+        "AACS",
+        "AADAT",
+        "AAGAB",
+        "AAK1",
+        "AAMDC",
+        "AAMP",
+        "AANAT",
+        "AAR2",
+        "AARD",
+        "AARS1",
+        "AARS2",
+        "AARSD1",
+        "AASDH",
+        "AASDHPPT",
+        "AASS",
+        "AATF"
+      ]
+    },
+    "Interferon_Microglia": {
+      "n_expressed_protein_coding": 13512,
+      "expressed_genes_sample": [
+        "A1BG",
+        "A1CF",
+        "A2M",
+        "A2ML1",
+        "AAAS",
+        "AACS",
+        "AADAT",
+        "AAGAB",
+        "AAK1",
+        "AAMDC",
+        "AAMP",
+        "AANAT",
+        "AAR2",
+        "AARD",
+        "AARS1",
+        "AARS2",
+        "AARSD1",
+        "AASDH",
+        "AASDHPPT",
+        "AASS"
+      ]
+    },
+    "Homeostatic_Microglia": {
+      "n_expressed_protein_coding": 15915,
+      "expressed_genes_sample": [
+        "A1BG",
+        "A1CF",
+        "A2M",
+        "A2ML1",
+        "A4GALT",
+        "A4GNT",
+        "AAAS",
+        "AACS",
+        "AADAT",
+        "AAGAB",
+        "AAK1",
+        "AAMDC",
+        "AAMP",
+        "AANAT",
+        "AAR2",
+        "AARD",
+        "AARS1",
+        "AARS2",
+        "AARSD1",
+        "AASDH"
+      ]
+    }
+  }
+}
